@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+      <title data-i18n="page_title">Hotel OM INN | Comfort | Clean | Convenient</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__bar">
+        <div class="nav__header">
+          <div class="logo nav__logo">
+            <div>OM</div>
+            <span data-i18n="logo_text">HOTEL<br />OM INN</span>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+          <div class="lang-toggle" id="lang-toggle">
+            <span class="lang-option active" data-lang="en">EN</span>
+            <span class="lang-separator">|</span>
+            <span class="lang-option" data-lang="hi">हि</span>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_about">About</a></li>
+          <li><a href="#room" data-i18n="nav_rooms">Rooms</a></li>
+          <li><a href="#feature" data-i18n="nav_features">Facilities</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="header" id="home">
+      <div class="section__container header__container">
+        <p class="section__subheader" data-i18n="header_subtitle">HOTEL OM INN</p>
+        <h1 data-i18n="header_title">Your Comfort<br />is Our Priority</h1>
+        <button class="btn" data-i18n="header_btn">BOOK YOUR STAY</button>
+      </div>
+    </header>
+
+    <section class="booking">
+      <div class="section__container booking__container">
+        <form action="/">
+          <div class="input__group">
+            <label for="arrival" data-i18n="booking_arrival_label">Arrival Date</label>
+            <input type="text" data-i18n-placeholder="booking_arrival_placeholder" placeholder="Your Arrival Date" />
+          </div>
+          <div class="input__group">
+            <label for="departure" data-i18n="booking_departure_label">Departure Date</label>
+            <input type="text" data-i18n-placeholder="booking_departure_placeholder" placeholder="Your Departure Date" />
+          </div>
+          <div class="input__group">
+            <label for="guests" data-i18n="booking_guests_label">Guests</label>
+            <input type="text" data-i18n-placeholder="booking_guests_placeholder" placeholder="No Of Guests" />
+          </div>
+          <button class="btn" data-i18n="booking_btn">Check Availability</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section__container about__container">
+        <div class="about__grid">
+          <div class="about__image">
+            <img src="assets/about-1.jpg" alt="about" />
+          </div>
+          <div class="about__card">
+            <span><i class="ri-user-line"></i></span>
+            <h4 data-i18n="about_card1_title">Friendly Staff</h4>
+            <p data-i18n="about_card1_desc">
+              Our dedicated team ensures a warm welcome and a comfortable stay
+            </p>
+          </div>
+          <div class="about__image">
+            <img src="assets/about-2.jpg" alt="about" />
+          </div>
+          <div class="about__card">
+            <span><i class="ri-award-line"></i></span>
+            <h4 data-i18n="about_card2_title">Best Stay</h4>
+            <p data-i18n="about_card2_desc">Enjoy the best price and quality stay in Khatu Shyam</p>
+          </div>
+        </div>
+        <div class="about__content">
+          <p class="section__subheader" data-i18n="about_subheader">ABOUT US</p>
+          <h2 class="section__header" data-i18n="about_title">Welcome to Hotel OM INN</h2>
+          <p class="section__description" data-i18n="about_desc">
+            Located beside ICICI Bank at Mada Chowraha, Dana Road, Khatu Shyam
+            (Rajasthan), Hotel OM INN offers well-furnished rooms with modern
+            amenities. Whether you're visiting the famous Khatu Shyam temple or
+            on a business trip, we provide comfort, cleanliness, and convenience
+            at an affordable price.
+          </p>
+          <button class="btn" data-i18n="about_btn">Book Now</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="room__container" id="room">
+      <p class="section__subheader" data-i18n="rooms_subheader">ROOMS</p>
+      <h2 class="section__header" data-i18n="rooms_title">Our Accommodations</h2>
+      <div class="room__grid">
+        <div class="room__card">
+          <img src="assets/room-1.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4 data-i18n="room1_title">Spacious Room</h4>
+              <p data-i18n="room1_desc">Well-furnished rooms with all modern amenities for a relaxing stay.</p>
+            </div>
+            <h3>₹1999<span>/night</span></h3>
+          </div>
+        </div>
+        <div class="room__card">
+          <img src="assets/room-2.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4 data-i18n="room2_title">Modern Room</h4>
+              <p data-i18n="room2_desc">Contemporary designed rooms with LCD TV and free Wi-Fi.</p>
+            </div>
+            <h3>₹2499<span>/night</span></h3>
+          </div>
+        </div>
+        <div class="room__card">
+          <img src="assets/room-3.jpg" alt="room" />
+          <div class="room__card__details">
+            <div>
+              <h4 data-i18n="room3_title">Family Suite</h4>
+              <p data-i18n="room3_desc">
+                Spacious suites ideal for families visiting Khatu Shyam temple.
+              </p>
+            </div>
+            <h3>₹3499<span>/night</span></h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="section__container intro__container">
+        <div class="intro__cotent">
+          <p class="section__subheader" data-i18n="promise_subheader">OUR PROMISE</p>
+          <h2 class="section__header" data-i18n="promise_title">Comfort | Clean | Convenient</h2>
+          <p class="section__description" data-i18n="promise_desc">
+            At Hotel OM INN, we prioritize your comfort above all. From
+            well-furnished rooms to 24x7 room service, free Wi-Fi, and CCTV
+            surveillance, every detail is designed to make your stay
+            hassle-free and memorable. Experience true hospitality at the best
+            price in Khatu Shyam.
+          </p>
+          <button class="btn" data-i18n="promise_btn">Book Now</button>
+        </div>
+        <div class="intro__video">
+          <video src="assets/luxury.mp4" autoplay muted loop></video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container feature__container" id="feature">
+      <p class="section__subheader" data-i18n="features_subheader">FACILITIES</p>
+      <h2 class="section__header" data-i18n="features_title">What We Offer</h2>
+      <div class="feature__grid">
+        <div class="feature__card">
+          <span><i class="ri-bed-line"></i></span>
+          <h4 data-i18n="feature1_title">Well Furnished Rooms</h4>
+          <p data-i18n="feature1_desc">
+            Comfortable and clean rooms with modern furniture and soft bedding
+            for a relaxing stay.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-customer-service-line"></i></span>
+          <h4 data-i18n="feature2_title">24x7 Room Service</h4>
+          <p data-i18n="feature2_desc">
+            Round-the-clock room service to cater to your needs anytime day or
+            night.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-wifi-line"></i></span>
+          <h4 data-i18n="feature3_title">Free Wi-Fi</h4>
+          <p data-i18n="feature3_desc">
+            Stay connected with high-speed internet access available throughout
+            the hotel premises.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-tv-line"></i></span>
+          <h4 data-i18n="feature4_title">LCD TV</h4>
+          <p data-i18n="feature4_desc">
+            All rooms are equipped with LCD TVs for your entertainment and
+            relaxation.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-battery-2-charge-line"></i></span>
+          <h4 data-i18n="feature5_title">Power Backup</h4>
+          <p data-i18n="feature5_desc">
+            Uninterrupted power supply with full backup to ensure a comfortable
+            stay.
+          </p>
+        </div>
+        <div class="feature__card">
+          <span><i class="ri-camera-line"></i></span>
+          <h4 data-i18n="feature6_title">CCTV Surveillance</h4>
+          <p data-i18n="feature6_desc">
+            Your safety is our priority with 24x7 CCTV monitoring across the
+            premises.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="gallery">
+      <div class="section__container menu__container">
+        <div class="menu__header">
+          <div>
+            <p class="section__subheader" data-i18n="gallery_subheader">GALLERY</p>
+            <h2 class="section__header" data-i18n="gallery_title">Our Premises</h2>
+          </div>
+          <div class="section__nav">
+            <span><i class="ri-arrow-left-line"></i></span>
+            <span><i class="ri-arrow-right-line"></i></span>
+          </div>
+        </div>
+        <ul class="menu__items">
+          <li>
+            <img src="assets/menu-1.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery1_title">Hotel Building</h4>
+              <p data-i18n="gallery1_desc">
+                Front view of Hotel OM INN with easy access and parking
+                facilities.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/menu-2.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery2_title">Reception</h4>
+              <p data-i18n="gallery2_desc">
+                Warm and welcoming reception area with friendly staff to assist
+                you.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/menu-3.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery3_title">Spacious Room</h4>
+              <p data-i18n="gallery3_desc">
+                Well-appointed rooms with ample space and modern furnishings.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/menu-4.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery4_title">Modern Room</h4>
+              <p data-i18n="gallery4_desc">
+                Contemporary rooms designed for comfort with LCD TV and Wi-Fi.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/menu-5.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery5_title">Bathroom</h4>
+              <p data-i18n="gallery5_desc">
+                Clean and hygienic bathrooms with modern sanitary fittings.
+              </p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/menu-6.jpg" alt="gallery" />
+            <div class="menu__details">
+              <h4 data-i18n="gallery6_title">Corridor</h4>
+              <p data-i18n="gallery6_desc">
+                Well-lit and secure corridors with CCTV surveillance.
+              </p>
+            </div>
+          </li>
+        </ul>
+        <div class="menu__images">
+          <img src="assets/menu-7.jpg" alt="gallery" />
+          <img src="assets/menu-8.jpg" alt="gallery" />
+          <img src="assets/menu-9.jpg" alt="gallery" />
+        </div>
+        <ul class="menu__banner">
+          <li>
+            <span><i class="ri-bed-line"></i></span>
+            <h4>25<span class="banner-plus">+</span></h4>
+            <p data-i18n="banner_rooms">Well Furnished Rooms</p>
+          </li>
+          <li>
+            <span><i class="ri-user-heart-line"></i></span>
+            <h4>500<span class="banner-plus">+</span></h4>
+            <p data-i18n="banner_guests">Happy Guests Served</p>
+          </li>
+          <li>
+            <span><i class="ri-award-line"></i></span>
+            <h4>BEST STAY</h4>
+            <p data-i18n="banner_award">Awarded by Guests</p>
+          </li>
+          <li>
+            <span><i class="ri-price-tag-line"></i></span>
+            <h4>BEST PRICE</h4>
+            <p data-i18n="banner_price">Affordable Rates</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section__container news__container" id="contact">
+      <div class="news__header">
+        <div>
+          <p class="section__subheader" data-i18n="contact_subheader">CONTACT</p>
+          <h2 class="section__header" data-i18n="contact_title">Get In Touch</h2>
+        </div>
+        <div class="section__nav">
+          <span><i class="ri-arrow-left-line"></i></span>
+          <span><i class="ri-arrow-right-line"></i></span>
+        </div>
+      </div>
+      <div class="news__grid">
+        <div class="news__card">
+          <span class="contact__icon"><i class="ri-phone-fill"></i></span>
+          <div class="news__card__title">
+            <p data-i18n="contact_phone_label">Phone</p>
+          </div>
+          <h4>+91 98077 37737</h4>
+          <p data-i18n="contact_phone_desc">
+            Call us for bookings, inquiries, or any assistance. We're here 24x7.
+          </p>
+          <h4 style="margin-top: 0.5rem">+91 87653 72426</h4>
+        </div>
+        <div class="news__card">
+          <span class="contact__icon"><i class="ri-map-pin-2-fill"></i></span>
+          <div class="news__card__title">
+            <p data-i18n="contact_location_label">Location</p>
+          </div>
+          <h4>Mada Chowraha, Dana Road</h4>
+          <p data-i18n="contact_location_desc">
+            Beside ICICI Bank, Khatu Shyam, Rajasthan - Our hotel is easily
+            accessible and close to the famous Khatu Shyam temple.
+          </p>
+        </div>
+        <div class="news__card">
+          <span class="contact__icon"><i class="ri-mail-line"></i></span>
+          <div class="news__card__title">
+            <p data-i18n="contact_email_label">Email & Web</p>
+          </div>
+          <h4>info@hotelominn.com</h4>
+          <p data-i18n="contact_email_desc">
+            Send us an email or visit our website for more details and online
+            bookings.
+          </p>
+          <h4 style="margin-top: 0.5rem">www.hotelominn.com</h4>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="logo footer__logo">
+            <div>OM</div>
+            <span data-i18n="logo_text">HOTEL<br />OM INN</span>
+          </div>
+          <p class="section__description" data-i18n="footer_desc">
+            Hotel OM INN offers comfortable, clean, and convenient
+            accommodation in Khatu Shyam, Rajasthan. Your comfort is our
+            priority.
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-youtube-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-linkedin-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_quicklinks">Quick Links</h4>
+          <div class="footer__links">
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#room" data-i18n="nav_rooms">Rooms</a></li>
+            <li><a href="#feature" data-i18n="nav_features">Facilities</a></li>
+            <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_contact">Contact Us</h4>
+          <div class="footer__links">
+            <li>
+              <span><i class="ri-phone-fill"></i></span>
+              <div>
+                <h5 data-i18n="footer_phone">Phone</h5>
+                <p>+91 98077 37737</p>
+              </div>
+            </li>
+            <li>
+              <span><i class="ri-phone-fill"></i></span>
+              <div>
+                <h5 data-i18n="footer_alt">Alternate</h5>
+                <p>+91 87653 72426</p>
+              </div>
+            </li>
+            <li>
+              <span><i class="ri-record-mail-line"></i></span>
+              <div>
+                <h5 data-i18n="footer_email">Email</h5>
+                <p>info@hotelominn.com</p>
+              </div>
+            </li>
+            <li>
+              <span><i class="ri-map-pin-2-fill"></i></span>
+              <div>
+                <h5 data-i18n="footer_location">Location</h5>
+                <p>Mada Chowraha, Dana Road, Khatu Shyam</p>
+              </div>
+            </li>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span data-i18n="footer_bar">Copyright &copy; 2026 Hotel OM INN. All rights reserved. | Designed &amp; Developed by Windforce Digital</span>
+      </div>
+    </footer>
+
+    <a href="tel:+91980737737" class="floating-cta">
+      <i class="ri-phone-fill"></i>
+      <span class="cta-text" data-i18n="cta_text">Call Now</span>
+    </a>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
